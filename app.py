@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return "Hello test app"
+    return "Hello test app my CI/CD"
 
 
 if __name__ == '__main__':
